@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": 1796415429146,
+  "updatedAt": 1796500297962,
   "contributionYears": {
     "2021": {
       "year": "2021",
@@ -7727,7 +7727,7 @@
       "year": "2025",
       "from": "2025-01-01T00:00:00.000Z",
       "to": "2026-01-01T00:00:00.000Z",
-      "fetchedAt": 1796415399819,
+      "fetchedAt": 1796500261516,
       "immutable": false,
       "data": {
         "totalCommitContributions": 242,
@@ -9478,7 +9478,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415399819
+          "metadataFetchedAt": 1796500261516
         },
         {
           "id": "R_kgDOGP6O5Q",
@@ -9538,25 +9538,25 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415399819
+          "metadataFetchedAt": 1796500261516
         }
       ]
     },
     "2026": {
       "year": "2026",
       "from": "2026-01-01T00:00:00.000Z",
-      "to": "2026-12-04T20:16:39.363Z",
-      "fetchedAt": 1796415400898,
+      "to": "2026-12-05T19:51:01.004Z",
+      "fetchedAt": 1796500262563,
       "immutable": false,
       "data": {
-        "totalCommitContributions": 899,
+        "totalCommitContributions": 901,
         "restrictedContributionsCount": 0,
         "totalIssueContributions": 1,
         "totalRepositoryContributions": 42,
         "totalPullRequestContributions": 3,
         "totalPullRequestReviewContributions": 0,
         "contributionCalendar": {
-          "totalContributions": 946,
+          "totalContributions": 948,
           "weeks": [
             {
               "contributionDays": [
@@ -11101,8 +11101,12 @@
                   "date": "2026-12-03"
                 },
                 {
-                  "contributionCount": 5,
+                  "contributionCount": 6,
                   "date": "2026-12-04"
+                },
+                {
+                  "contributionCount": 1,
+                  "date": "2026-12-05"
                 }
               ]
             }
@@ -11127,7 +11131,7 @@
           "nameWithOwner": "21142/stats",
           "owner": "21142",
           "counts": {
-            "commits": 259,
+            "commits": 260,
             "issues": 0,
             "pullRequests": 0,
             "pullRequestReviews": 0,
@@ -11139,7 +11143,7 @@
           "nameWithOwner": "21142/stats-remotion",
           "owner": "21142",
           "counts": {
-            "commits": 304,
+            "commits": 305,
             "issues": 0,
             "pullRequests": 0,
             "pullRequestReviews": 0,
@@ -11205,7 +11209,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415400898
+          "metadataFetchedAt": 1796500262563
         },
         {
           "id": "R_kgDORLIYjA",
@@ -11222,8 +11226,8 @@
           "viewerPermission": "ADMIN",
           "createdAt": "2026-02-08T02:01:20Z",
           "updatedAt": "2026-11-11T19:13:59Z",
-          "pushedAt": "2026-12-03T14:26:14Z",
-          "defaultBranchOid": "9b560bf1f27fa16749a408937ee827d666ec1401",
+          "pushedAt": "2026-12-04T20:17:10Z",
+          "defaultBranchOid": "6846cf11d28929f43a04e6afde8ffb0594037309",
           "stars": 0,
           "forks": 0,
           "primaryLanguage": null,
@@ -11240,7 +11244,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415400898
+          "metadataFetchedAt": 1796500262563
         },
         {
           "id": "R_kgDORLYhzg",
@@ -11257,8 +11261,8 @@
           "viewerPermission": "ADMIN",
           "createdAt": "2026-02-08T12:41:04Z",
           "updatedAt": "2026-11-12T07:36:57Z",
-          "pushedAt": "2026-12-04T00:34:10Z",
-          "defaultBranchOid": "35059380a1a79d4419a87acc15dd14cb6e2c7e5d",
+          "pushedAt": "2026-12-05T06:57:29Z",
+          "defaultBranchOid": "7c3f33a161b9f3475c0aa88d494dd39b74fb0d3d",
           "stars": 0,
           "forks": 0,
           "primaryLanguage": "TypeScript",
@@ -11294,7 +11298,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415400898
+          "metadataFetchedAt": 1796500262563
         },
         {
           "id": "R_kgDOM5m71Q",
@@ -11348,7 +11352,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415400898
+          "metadataFetchedAt": 1796500262563
         },
         {
           "id": "R_kgDOItNLCQ",
@@ -11364,10 +11368,10 @@
           "visibility": "PUBLIC",
           "viewerPermission": "READ",
           "createdAt": "2023-01-02T04:19:54Z",
-          "updatedAt": "2026-12-04T02:09:49Z",
+          "updatedAt": "2026-12-05T15:52:49Z",
           "pushedAt": "2026-05-28T14:33:12Z",
           "defaultBranchOid": "f189de79ceef7c1ef69f61f12e272f99b4cdb699",
-          "stars": 7807,
+          "stars": 7806,
           "forks": 742,
           "primaryLanguage": "TypeScript",
           "topics": [
@@ -11436,14 +11440,14 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796415400898
+          "metadataFetchedAt": 1796500262563
         }
       ]
     }
   },
   "repositories": {
     "R_kgDOHAOf3g": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOHAOf3g",
         "name": "21142",
@@ -11479,11 +11483,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415400898
+        "metadataFetchedAt": 1796500262563
       }
     },
     "R_kgDONCEh7g": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDONCEh7g",
         "name": "merxio",
@@ -11542,7 +11546,7 @@
       }
     },
     "R_kgDOHMHOEg": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOHMHOEg",
         "name": "packing-app-arch-example",
@@ -11589,7 +11593,7 @@
       }
     },
     "R_kgDOM4eBoQ": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOM4eBoQ",
         "name": "pay-with-erc20",
@@ -11648,7 +11652,7 @@
       }
     },
     "R_kgDOIYO1NQ": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOIYO1NQ",
         "name": "podopieczni",
@@ -11707,7 +11711,7 @@
       }
     },
     "R_kgDOG66Syw": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOG66Syw",
         "name": "spotify-nextjs",
@@ -11760,7 +11764,7 @@
       }
     },
     "R_kgDORLIYjA": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDORLIYjA",
         "name": "stats",
@@ -11776,8 +11780,8 @@
         "viewerPermission": "ADMIN",
         "createdAt": "2026-02-08T02:01:20Z",
         "updatedAt": "2026-11-11T19:13:59Z",
-        "pushedAt": "2026-12-03T14:26:14Z",
-        "defaultBranchOid": "9b560bf1f27fa16749a408937ee827d666ec1401",
+        "pushedAt": "2026-12-04T20:17:10Z",
+        "defaultBranchOid": "6846cf11d28929f43a04e6afde8ffb0594037309",
         "stars": 0,
         "forks": 0,
         "primaryLanguage": null,
@@ -11796,11 +11800,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415400898
+        "metadataFetchedAt": 1796500262563
       }
     },
     "R_kgDORLYhzg": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDORLYhzg",
         "name": "stats-remotion",
@@ -11816,8 +11820,8 @@
         "viewerPermission": "ADMIN",
         "createdAt": "2026-02-08T12:41:04Z",
         "updatedAt": "2026-11-12T07:36:57Z",
-        "pushedAt": "2026-12-04T00:34:10Z",
-        "defaultBranchOid": "35059380a1a79d4419a87acc15dd14cb6e2c7e5d",
+        "pushedAt": "2026-12-05T06:57:29Z",
+        "defaultBranchOid": "7c3f33a161b9f3475c0aa88d494dd39b74fb0d3d",
         "stars": 0,
         "forks": 0,
         "primaryLanguage": "TypeScript",
@@ -11855,11 +11859,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415400898
+        "metadataFetchedAt": 1796500262563
       }
     },
     "R_kgDOM5m71Q": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOM5m71Q",
         "name": "swapdapp",
@@ -11914,11 +11918,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415400898
+        "metadataFetchedAt": 1796500262563
       }
     },
     "R_kgDOM_BwhA": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOM_BwhA",
         "name": "token-based-access",
@@ -11977,7 +11981,7 @@
       }
     },
     "R_kgDOJzK38g": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOJzK38g",
         "name": "twitopia",
@@ -12036,7 +12040,7 @@
       }
     },
     "R_kgDOJyNUfg": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOJyNUfg",
         "name": "upvibe",
@@ -12095,7 +12099,7 @@
       }
     },
     "R_kgDOM3Q5ag": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOM3Q5ag",
         "name": "web3authenticator",
@@ -12154,7 +12158,7 @@
       }
     },
     "R_kgDOGP6O5Q": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOGP6O5Q",
         "name": "core",
@@ -12214,11 +12218,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415399819
+        "metadataFetchedAt": 1796500261516
       }
     },
     "R_kgDOItNLCQ": {
-      "fetchedAt": 1796415424734,
+      "fetchedAt": 1796500281603,
       "repository": {
         "id": "R_kgDOItNLCQ",
         "name": "next-forge",
@@ -12233,10 +12237,10 @@
         "visibility": "PUBLIC",
         "viewerPermission": "READ",
         "createdAt": "2023-01-02T04:19:54Z",
-        "updatedAt": "2026-12-04T02:09:49Z",
+        "updatedAt": "2026-12-05T15:52:49Z",
         "pushedAt": "2026-05-28T14:33:12Z",
         "defaultBranchOid": "f189de79ceef7c1ef69f61f12e272f99b4cdb699",
-        "stars": 7807,
+        "stars": 7806,
         "forks": 742,
         "primaryLanguage": "TypeScript",
         "topics": [
@@ -12307,7 +12311,7 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796415400898
+        "metadataFetchedAt": 1796500262563
       }
     }
   },
@@ -12385,12 +12389,13 @@
       "status": "fresh"
     },
     "R_kgDORLYhzg": {
-      "additions": 24111,
-      "deletions": 142,
-      "commits": 304,
-      "fetchedAt": 1796415426421,
-      "defaultBranchOid": "35059380a1a79d4419a87acc15dd14cb6e2c7e5d",
-      "status": "fresh"
+      "additions": 0,
+      "deletions": 0,
+      "commits": 0,
+      "fetchedAt": 1796500297745,
+      "defaultBranchOid": "7c3f33a161b9f3475c0aa88d494dd39b74fb0d3d",
+      "status": "pending",
+      "error": "GitHub still computing contributor stats (202)"
     },
     "R_kgDONCEh7g": {
       "additions": 19897,
@@ -12401,12 +12406,13 @@
       "status": "fresh"
     },
     "R_kgDORLIYjA": {
-      "additions": 101468,
-      "deletions": 48034,
-      "commits": 259,
-      "fetchedAt": 1796415428791,
-      "defaultBranchOid": "9b560bf1f27fa16749a408937ee827d666ec1401",
-      "status": "fresh"
+      "additions": 0,
+      "deletions": 0,
+      "commits": 0,
+      "fetchedAt": 1796500297744,
+      "defaultBranchOid": "6846cf11d28929f43a04e6afde8ffb0594037309",
+      "status": "pending",
+      "error": "GitHub still computing contributor stats (202)"
     },
     "R_kgDOGP6O5Q": {
       "additions": 55427,
@@ -13022,9 +13028,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415424871,
+      "fetchedAt": 1796500281957,
       "status": "fresh"
     },
     "R_kgDOHAOf3g": {
@@ -13580,14 +13591,19 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 2,
           "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415424927,
+      "fetchedAt": 1796500281979,
       "status": "fresh"
     },
     "R_kgDOIYO1NQ": {
-      "count": 2,
-      "uniques": 2,
+      "count": 1,
+      "uniques": 1,
       "days": [
         {
           "timestamp": "2026-08-16T00:00:00Z",
@@ -14138,9 +14154,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415424978,
+      "fetchedAt": 1796500282170,
       "status": "fresh"
     },
     "R_kgDOJyNUfg": {
@@ -14696,9 +14717,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425065,
+      "fetchedAt": 1796500282196,
       "status": "fresh"
     },
     "R_kgDOM_BwhA": {
@@ -15254,9 +15280,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425229,
+      "fetchedAt": 1796500282424,
       "status": "fresh"
     },
     "R_kgDOJzK38g": {
@@ -15812,9 +15843,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425103,
+      "fetchedAt": 1796500282399,
       "status": "fresh"
     },
     "R_kgDOM4eBoQ": {
@@ -16370,9 +16406,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425329,
+      "fetchedAt": 1796500282712,
       "status": "fresh"
     },
     "R_kgDOM3Q5ag": {
@@ -16953,9 +16994,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425253,
+      "fetchedAt": 1796500282628,
       "status": "fresh"
     },
     "R_kgDOM5m71Q": {
@@ -17511,9 +17557,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425376,
+      "fetchedAt": 1796500282853,
       "status": "fresh"
     },
     "R_kgDONCEh7g": {
@@ -18069,9 +18120,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425443,
+      "fetchedAt": 1796500282927,
       "status": "fresh"
     },
     "R_kgDORLIYjA": {
@@ -18627,9 +18683,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425529,
+      "fetchedAt": 1796500283079,
       "status": "fresh"
     },
     "R_kgDORLYhzg": {
@@ -19185,9 +19246,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425544,
+      "fetchedAt": 1796500283149,
       "status": "fresh"
     },
     "R_kgDOG66Syw": {
@@ -19743,9 +19809,14 @@
           "timestamp": "2026-12-03T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-04T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796415425695,
+      "fetchedAt": 1796500283321,
       "status": "fresh"
     }
   },
@@ -19871,19 +19942,19 @@
       "contributors:R_kgDORLYhzg:29adddb17badeb8200cdf766d26c34b58cb3397a": 1784555983150,
       "contributors:R_kgDORLIYjA:1c2b8b2a1516ed54d582e97f5919983db54af828": 1784641322697,
       "contributors:R_kgDORLYhzg:c460f66ca37ea2ef2244418104655147d8ce029c": 1784641324939,
-      "traffic:R_kgDOHMHOEg": 1796415424871,
-      "traffic:R_kgDOHAOf3g": 1796415424927,
-      "traffic:R_kgDOIYO1NQ": 1796415424978,
-      "traffic:R_kgDOJyNUfg": 1796415425065,
-      "traffic:R_kgDOM_BwhA": 1796415425229,
-      "traffic:R_kgDOJzK38g": 1796415425103,
-      "traffic:R_kgDOM4eBoQ": 1796415425329,
-      "traffic:R_kgDOM3Q5ag": 1796415425253,
-      "traffic:R_kgDOM5m71Q": 1796415425376,
-      "traffic:R_kgDONCEh7g": 1796415425443,
-      "traffic:R_kgDORLIYjA": 1796415425529,
-      "traffic:R_kgDORLYhzg": 1796415425544,
-      "traffic:R_kgDOG66Syw": 1796415425695,
+      "traffic:R_kgDOHMHOEg": 1796500281957,
+      "traffic:R_kgDOHAOf3g": 1796500281979,
+      "traffic:R_kgDOIYO1NQ": 1796500282170,
+      "traffic:R_kgDOJyNUfg": 1796500282196,
+      "traffic:R_kgDOM_BwhA": 1796500282424,
+      "traffic:R_kgDOJzK38g": 1796500282399,
+      "traffic:R_kgDOM4eBoQ": 1796500282712,
+      "traffic:R_kgDOM3Q5ag": 1796500282628,
+      "traffic:R_kgDOM5m71Q": 1796500282853,
+      "traffic:R_kgDONCEh7g": 1796500282927,
+      "traffic:R_kgDORLIYjA": 1796500283079,
+      "traffic:R_kgDORLYhzg": 1796500283149,
+      "traffic:R_kgDOG66Syw": 1796500283321,
       "contributors:R_kgDORLIYjA:eb0a17ef2dd5ba43be7e9f0466c3c3e1e0fa4c22": 1788131278783,
       "contributors:R_kgDORLYhzg:57090eda4eb76bfef66f5632957d0e70d08840a6": 1788131293230,
       "contributors:R_kgDORLIYjA:a856c728e0233d579456d6641f6909cfcc3f6be3": 1788201840630,
@@ -20075,7 +20146,9 @@
       "contributors:R_kgDORLYhzg:bda7c923d613e36a00b565c0e73869a84c5fb662": 1796307970742,
       "contributors:R_kgDORLIYjA:df9e27dfa105b1c8f6a1aa8e2b887c9a5bd84ff1": 1796307970774,
       "contributors:R_kgDORLYhzg:35059380a1a79d4419a87acc15dd14cb6e2c7e5d": 1796415426421,
-      "contributors:R_kgDORLIYjA:9b560bf1f27fa16749a408937ee827d666ec1401": 1796415428791
+      "contributors:R_kgDORLIYjA:9b560bf1f27fa16749a408937ee827d666ec1401": 1796415428791,
+      "contributors:R_kgDORLIYjA:6846cf11d28929f43a04e6afde8ffb0594037309": 1796500297744,
+      "contributors:R_kgDORLYhzg:7c3f33a161b9f3475c0aa88d494dd39b74fb0d3d": 1796500297745
     },
     "failures": {}
   }
