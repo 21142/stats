@@ -10,11 +10,11 @@
   "websiteUrl": "maciejgalinski.mg-digitalsolutions.com",
   "createdAt": "2021-03-11T09:53:47Z",
   "repoViews": 2,
-  "linesOfCodeChanged": 778344,
-  "linesAdded": 517982,
-  "linesDeleted": 260362,
-  "commitCount": 1063,
-  "totalCommits": 1834,
+  "linesOfCodeChanged": 778815,
+  "linesAdded": 518263,
+  "linesDeleted": 260552,
+  "commitCount": 1065,
+  "totalCommits": 1837,
   "totalPullRequests": 287,
   "totalPullRequestReviews": 3,
   "codeByteTotal": 4735338,
@@ -76,14 +76,14 @@
   "repositoriesContributedTo": 4,
   "discussionsStarted": 0,
   "discussionsAnswered": 0,
-  "totalContributions": 2549,
+  "totalContributions": 2552,
   "contributionStats": {
-    "longestStreak": 327,
-    "currentStreak": 327,
+    "longestStreak": 329,
+    "currentStreak": 329,
     "mostActiveDay": "Thursday",
     "averagePerDay": 1.2,
     "averagePerWeek": 8.39,
-    "averagePerMonth": 35.97,
+    "averagePerMonth": 35.98,
     "monthlyBreakdown": [
       {
         "month": "2021-03",
@@ -363,7 +363,11 @@
       },
       {
         "month": "2026-12",
-        "contributions": 79
+        "contributions": 80
+      },
+      {
+        "month": "2027-01",
+        "contributions": 2
       }
     ],
     "yearlyBreakdown": [
@@ -389,7 +393,11 @@
       },
       {
         "year": "2026",
-        "contributions": 1014
+        "contributions": 1015
+      },
+      {
+        "year": "2027",
+        "contributions": 2
       }
     ],
     "peakDay": {
@@ -404,10 +412,10 @@
     "archivedRepos": 1,
     "forkedRepos": 1,
     "originalRepos": 77,
-    "activeRepos": 73,
+    "activeRepos": 1,
     "reposWithStars": 3,
-    "reposCreatedThisYear": 45,
-    "averageStarsPerRepo": 101.86
+    "reposCreatedThisYear": 0,
+    "averageStarsPerRepo": 101.87
   },
   "computedStats": {
     "totalRepos": 78,
@@ -416,10 +424,10 @@
     "archivedRepos": 1,
     "forkedRepos": 1,
     "originalRepos": 77,
-    "activeRepos": 73,
+    "activeRepos": 1,
     "reposWithStars": 3,
-    "reposCreatedThisYear": 45,
-    "averageStarsPerRepo": 101.86,
+    "reposCreatedThisYear": 0,
+    "averageStarsPerRepo": 101.87,
     "languageCount": 8,
     "primaryLanguage": "TypeScript",
     "primaryLanguageThisYear": "TypeScript",
@@ -427,44 +435,20 @@
       {
         "languageName": "TypeScript",
         "color": "#3178c6",
-        "value": 3586623,
-        "percentage": 92.2
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 250763,
-        "percentage": 6.45
-      },
-      {
-        "languageName": "MDX",
-        "color": "#fcb32c",
-        "value": 28847,
-        "percentage": 0.74
+        "value": 335377,
+        "percentage": 99.94
       },
       {
         "languageName": "CSS",
         "color": "#663399",
-        "value": 21312,
-        "percentage": 0.55
+        "value": 106,
+        "percentage": 0.03
       },
       {
-        "languageName": "SCSS",
-        "color": "#c6538c",
-        "value": 1607,
-        "percentage": 0.04
-      },
-      {
-        "languageName": "HTML",
-        "color": "#e34c26",
-        "value": 560,
-        "percentage": 0.01
-      },
-      {
-        "languageName": "Handlebars",
-        "color": "#f7931e",
-        "value": 470,
-        "percentage": 0.01
+        "languageName": "JavaScript",
+        "color": "#f1e05a",
+        "value": 99,
+        "percentage": 0.03
       }
     ],
     "totalTopics": 15,
@@ -547,23 +531,23 @@
       "tailwindcss",
       "typescript"
     ],
-    "contributionsThisYear": 1014,
-    "contributionsLastYear": 308,
-    "yearOverYearGrowth": 229.22,
+    "contributionsThisYear": 2,
+    "contributionsLastYear": 1015,
+    "yearOverYearGrowth": -99.8,
     "mostProductiveMonth": {
       "month": "2023-10",
       "contributions": 171
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 1834,
+    "totalCommitContributions": 1837,
     "restrictedContributionsCount": 385,
     "totalIssueContributions": 42,
     "totalRepositoryContributions": 70,
     "totalPullRequestContributions": 212,
     "totalPullRequestReviewContributions": 3,
     "contributionCalendar": {
-      "totalContributions": 2549,
+      "totalContributions": 2552,
       "weeks": [
         {
           "contributionDays": [
@@ -10296,8 +10280,20 @@
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 3,
+              "contributionCount": 4,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 1,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 1,
+              "date": "2027-01-01"
             }
           ]
         }
@@ -10448,9 +10444,9 @@
   ],
   "closedIssues": 41,
   "openIssues": 1,
-  "fetchedAt": 1798745381573,
+  "fetchedAt": 1798831558066,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T19:29:41.573Z",
+  "generatedAt": "2027-01-01T19:25:58.066Z",
   "profile": {
     "name": "macG",
     "login": "21142",
@@ -10466,15 +10462,15 @@
     "following": 3
   },
   "profileContributions": {
-    "totalContributions": 2549,
-    "totalCommitContributions": 1834,
+    "totalContributions": 2552,
+    "totalCommitContributions": 1837,
     "restrictedContributionsCount": 385,
     "totalIssueContributions": 42,
     "totalRepositoryContributions": 70,
     "totalPullRequestContributions": 212,
     "totalPullRequestReviewContributions": 3,
     "contributionCalendar": {
-      "totalContributions": 2549,
+      "totalContributions": 2552,
       "weeks": [
         {
           "contributionDays": [
@@ -20207,20 +20203,32 @@
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 3,
+              "contributionCount": 4,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 1,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 1,
+              "date": "2027-01-01"
             }
           ]
         }
       ]
     },
     "stats": {
-      "longestStreak": 327,
-      "currentStreak": 327,
+      "longestStreak": 329,
+      "currentStreak": 329,
       "mostActiveDay": "Thursday",
       "averagePerDay": 1.2,
       "averagePerWeek": 8.39,
-      "averagePerMonth": 35.97,
+      "averagePerMonth": 35.98,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -20500,7 +20508,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 79
+          "contributions": 80
+        },
+        {
+          "month": "2027-01",
+          "contributions": 2
         }
       ],
       "yearlyBreakdown": [
@@ -20526,7 +20538,11 @@
         },
         {
           "year": "2026",
-          "contributions": 1014
+          "contributions": 1015
+        },
+        {
+          "year": "2027",
+          "contributions": 2
         }
       ],
       "peakDay": {
@@ -20612,7 +20628,7 @@
         "nameWithOwner": "21142/stats",
         "owner": "21142",
         "counts": {
-          "commits": 286,
+          "commits": 287,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -20624,7 +20640,7 @@
         "nameWithOwner": "21142/stats-remotion",
         "owner": "21142",
         "counts": {
-          "commits": 330,
+          "commits": 332,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -20720,7 +20736,8 @@
       "complete": true,
       "yearsFetched": [
         "2025",
-        "2026"
+        "2026",
+        "2027"
       ],
       "yearsFromCache": [
         "2021",
@@ -20776,7 +20793,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745350522
+      "metadataFetchedAt": 1798831530228
     },
     {
       "id": "R_kgDONCEh7g",
@@ -21055,8 +21072,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2026-02-08T02:01:20Z",
       "updatedAt": "2026-11-11T19:13:59Z",
-      "pushedAt": "2026-12-30T23:27:56Z",
-      "defaultBranchOid": "939630afc3cfefd9416dee62fe55de5db0a44386",
+      "pushedAt": "2026-12-31T19:29:44Z",
+      "defaultBranchOid": "f2cb67aa2e8c2c16aeef3129f65207cc333a16b9",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -21069,13 +21086,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 286,
+        "commits": 287,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745350522
+      "metadataFetchedAt": 1798831530228
     },
     {
       "id": "R_kgDORLYhzg",
@@ -21092,8 +21109,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2026-02-08T12:41:04Z",
       "updatedAt": "2026-11-12T07:36:57Z",
-      "pushedAt": "2026-12-31T05:44:32Z",
-      "defaultBranchOid": "41d2795b1264b29759a532116e0f59313af0905a",
+      "pushedAt": "2027-01-01T06:02:23Z",
+      "defaultBranchOid": "69f952ee69419a3c365670693ebe7b7555b2ee11",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "TypeScript",
@@ -21125,13 +21142,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 330,
+        "commits": 332,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745350522
+      "metadataFetchedAt": 1798831533875
     },
     {
       "id": "R_kgDOM5m71Q",
@@ -21187,7 +21204,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745350522
+      "metadataFetchedAt": 1798831530228
     },
     {
       "id": "R_kgDOM_BwhA",
@@ -21472,7 +21489,7 @@
         "pullRequestReviews": 2,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745349350
+      "metadataFetchedAt": 1798831529176
     },
     {
       "id": "R_kgDOItNLCQ",
@@ -21488,11 +21505,11 @@
       "visibility": "PUBLIC",
       "viewerPermission": "READ",
       "createdAt": "2023-01-02T04:19:54Z",
-      "updatedAt": "2026-12-30T19:44:50Z",
+      "updatedAt": "2026-12-31T22:05:35Z",
       "pushedAt": "2026-12-08T22:38:14Z",
       "defaultBranchOid": "f189de79ceef7c1ef69f61f12e272f99b4cdb699",
-      "stars": 7831,
-      "forks": 749,
+      "stars": 7832,
+      "forks": 748,
       "primaryLanguage": "TypeScript",
       "topics": [
         "nextjs",
@@ -21562,7 +21579,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745350522
+      "metadataFetchedAt": 1798831530228
     }
   ],
   "repoMetrics": {
@@ -21682,10 +21699,10 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 1063,
-      "linesAdded": 517982,
-      "linesDeleted": 260362,
-      "linesOfCodeChanged": 778344,
+      "totalCommits": 1065,
+      "linesAdded": 518263,
+      "linesDeleted": 260552,
+      "linesOfCodeChanged": 778815,
       "reposCompleted": 15,
       "reposPending": 0,
       "reposFailed": 0
@@ -21704,10 +21721,10 @@
       "archivedRepos": 1,
       "forkedRepos": 1,
       "originalRepos": 77,
-      "activeRepos": 73,
+      "activeRepos": 1,
       "reposWithStars": 3,
-      "reposCreatedThisYear": 45,
-      "averageStarsPerRepo": 101.86
+      "reposCreatedThisYear": 0,
+      "averageStarsPerRepo": 101.87
     },
     "computedStats": {
       "totalRepos": 78,
@@ -21716,10 +21733,10 @@
       "archivedRepos": 1,
       "forkedRepos": 1,
       "originalRepos": 77,
-      "activeRepos": 73,
+      "activeRepos": 1,
       "reposWithStars": 3,
-      "reposCreatedThisYear": 45,
-      "averageStarsPerRepo": 101.86,
+      "reposCreatedThisYear": 0,
+      "averageStarsPerRepo": 101.87,
       "languageCount": 8,
       "primaryLanguage": "TypeScript",
       "primaryLanguageThisYear": "TypeScript",
@@ -21727,44 +21744,20 @@
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 3586623,
-          "percentage": 92.2
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 250763,
-          "percentage": 6.45
-        },
-        {
-          "languageName": "MDX",
-          "color": "#fcb32c",
-          "value": 28847,
-          "percentage": 0.74
+          "value": 335377,
+          "percentage": 99.94
         },
         {
           "languageName": "CSS",
           "color": "#663399",
-          "value": 21312,
-          "percentage": 0.55
+          "value": 106,
+          "percentage": 0.03
         },
         {
-          "languageName": "SCSS",
-          "color": "#c6538c",
-          "value": 1607,
-          "percentage": 0.04
-        },
-        {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 560,
-          "percentage": 0.01
-        },
-        {
-          "languageName": "Handlebars",
-          "color": "#f7931e",
-          "value": 470,
-          "percentage": 0.01
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 99,
+          "percentage": 0.03
         }
       ],
       "totalTopics": 15,
@@ -21847,9 +21840,9 @@
         "tailwindcss",
         "typescript"
       ],
-      "contributionsThisYear": 1014,
-      "contributionsLastYear": 308,
-      "yearOverYearGrowth": 229.22,
+      "contributionsThisYear": 2,
+      "contributionsLastYear": 1015,
+      "yearOverYearGrowth": -99.8,
       "mostProductiveMonth": {
         "month": "2023-10",
         "contributions": 171
@@ -21860,9 +21853,9 @@
     "readmeSummary": {
       "name": "macG",
       "username": "21142",
-      "totalContributions": 2549,
-      "currentStreak": 327,
-      "longestStreak": 327,
+      "totalContributions": 2552,
+      "currentStreak": 329,
+      "longestStreak": 329,
       "topLanguages": [
         {
           "languageName": "TypeScript",
@@ -21897,20 +21890,20 @@
       ],
       "starsReceived": 1,
       "forksReceived": 0,
-      "activeRepos": 73,
-      "refreshedAt": "2026-12-31T19:29:41.573Z",
+      "activeRepos": 1,
+      "refreshedAt": "2027-01-01T19:25:58.066Z",
       "complete": true
     },
     "cards": [
       {
         "id": "total-contributions",
         "label": "Total contributions",
-        "value": "2.5K"
+        "value": "2.6K"
       },
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "327 days"
+        "value": "329 days"
       },
       {
         "id": "languages",
@@ -21952,7 +21945,11 @@
       },
       {
         "period": "2026",
-        "contributions": 1014
+        "contributions": 1015
+      },
+      {
+        "period": "2027",
+        "contributions": 2
       }
     ],
     "highlights": [
@@ -21986,14 +21983,14 @@
         {
           "id": "contributions",
           "title": "Contribution history",
-          "metric": "2.5K",
-          "supportingText": "327 day longest streak"
+          "metric": "2.6K",
+          "supportingText": "329 day longest streak"
         },
         {
           "id": "repositories",
           "title": "Repository footprint",
           "metric": 78,
-          "supportingText": "73 active this year"
+          "supportingText": "1 active this year"
         },
         {
           "id": "languages",
@@ -22012,16 +22009,16 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1798745347902,
-    "finishedAt": 1798745381573,
-    "durationMs": 33671,
+    "startedAt": 1798831527730,
+    "finishedAt": 1798831558066,
+    "durationMs": 30336,
     "coreComplete": true,
     "complete": true,
     "cache": {
       "stablePath": ".github-profile-stats/cache.json",
       "volatilePath": ".github-profile-stats/volatile-cache.json",
       "contributionYearsFromCache": 4,
-      "contributionYearsFetched": 2,
+      "contributionYearsFetched": 3,
       "repositoriesFromCache": 14,
       "repositoriesFetched": 75
     },
@@ -22035,15 +22032,15 @@
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4993,
-        "used": 7,
-        "resetAt": "2026-12-31T19:30:41Z"
+        "remaining": 4996,
+        "used": 4,
+        "resetAt": "2027-01-01T20:13:57Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4981,
-        "used": 19,
-        "resetAt": "2026-12-31T20:29:33.000Z"
+        "remaining": 4980,
+        "used": 20,
+        "resetAt": "2027-01-01T19:30:41.000Z"
       }
     },
     "warnings": [
@@ -22064,11 +22061,11 @@
     "websiteUrl": "maciejgalinski.mg-digitalsolutions.com",
     "createdAt": "2021-03-11T09:53:47Z",
     "repoViews": 2,
-    "linesOfCodeChanged": 778344,
-    "linesAdded": 517982,
-    "linesDeleted": 260362,
-    "commitCount": 1063,
-    "totalCommits": 1834,
+    "linesOfCodeChanged": 778815,
+    "linesAdded": 518263,
+    "linesDeleted": 260552,
+    "commitCount": 1065,
+    "totalCommits": 1837,
     "totalPullRequests": 287,
     "totalPullRequestReviews": 3,
     "codeByteTotal": 4735338,
@@ -22130,14 +22127,14 @@
     "repositoriesContributedTo": 4,
     "discussionsStarted": 0,
     "discussionsAnswered": 0,
-    "totalContributions": 2549,
+    "totalContributions": 2552,
     "contributionStats": {
-      "longestStreak": 327,
-      "currentStreak": 327,
+      "longestStreak": 329,
+      "currentStreak": 329,
       "mostActiveDay": "Thursday",
       "averagePerDay": 1.2,
       "averagePerWeek": 8.39,
-      "averagePerMonth": 35.97,
+      "averagePerMonth": 35.98,
       "monthlyBreakdown": [
         {
           "month": "2021-03",
@@ -22417,7 +22414,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 79
+          "contributions": 80
+        },
+        {
+          "month": "2027-01",
+          "contributions": 2
         }
       ],
       "yearlyBreakdown": [
@@ -22443,7 +22444,11 @@
         },
         {
           "year": "2026",
-          "contributions": 1014
+          "contributions": 1015
+        },
+        {
+          "year": "2027",
+          "contributions": 2
         }
       ],
       "peakDay": {
@@ -22458,10 +22463,10 @@
       "archivedRepos": 1,
       "forkedRepos": 1,
       "originalRepos": 77,
-      "activeRepos": 73,
+      "activeRepos": 1,
       "reposWithStars": 3,
-      "reposCreatedThisYear": 45,
-      "averageStarsPerRepo": 101.86
+      "reposCreatedThisYear": 0,
+      "averageStarsPerRepo": 101.87
     },
     "computedStats": {
       "totalRepos": 78,
@@ -22470,10 +22475,10 @@
       "archivedRepos": 1,
       "forkedRepos": 1,
       "originalRepos": 77,
-      "activeRepos": 73,
+      "activeRepos": 1,
       "reposWithStars": 3,
-      "reposCreatedThisYear": 45,
-      "averageStarsPerRepo": 101.86,
+      "reposCreatedThisYear": 0,
+      "averageStarsPerRepo": 101.87,
       "languageCount": 8,
       "primaryLanguage": "TypeScript",
       "primaryLanguageThisYear": "TypeScript",
@@ -22481,44 +22486,20 @@
         {
           "languageName": "TypeScript",
           "color": "#3178c6",
-          "value": 3586623,
-          "percentage": 92.2
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 250763,
-          "percentage": 6.45
-        },
-        {
-          "languageName": "MDX",
-          "color": "#fcb32c",
-          "value": 28847,
-          "percentage": 0.74
+          "value": 335377,
+          "percentage": 99.94
         },
         {
           "languageName": "CSS",
           "color": "#663399",
-          "value": 21312,
-          "percentage": 0.55
+          "value": 106,
+          "percentage": 0.03
         },
         {
-          "languageName": "SCSS",
-          "color": "#c6538c",
-          "value": 1607,
-          "percentage": 0.04
-        },
-        {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 560,
-          "percentage": 0.01
-        },
-        {
-          "languageName": "Handlebars",
-          "color": "#f7931e",
-          "value": 470,
-          "percentage": 0.01
+          "languageName": "JavaScript",
+          "color": "#f1e05a",
+          "value": 99,
+          "percentage": 0.03
         }
       ],
       "totalTopics": 15,
@@ -22601,23 +22582,23 @@
         "tailwindcss",
         "typescript"
       ],
-      "contributionsThisYear": 1014,
-      "contributionsLastYear": 308,
-      "yearOverYearGrowth": 229.22,
+      "contributionsThisYear": 2,
+      "contributionsLastYear": 1015,
+      "yearOverYearGrowth": -99.8,
       "mostProductiveMonth": {
         "month": "2023-10",
         "contributions": 171
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 1834,
+      "totalCommitContributions": 1837,
       "restrictedContributionsCount": 385,
       "totalIssueContributions": 42,
       "totalRepositoryContributions": 70,
       "totalPullRequestContributions": 212,
       "totalPullRequestReviewContributions": 3,
       "contributionCalendar": {
-        "totalContributions": 2549,
+        "totalContributions": 2552,
         "weeks": [
           {
             "contributionDays": [
@@ -32350,8 +32331,20 @@
                 "date": "2026-12-30"
               },
               {
-                "contributionCount": 3,
+                "contributionCount": 4,
                 "date": "2026-12-31"
+              },
+              {
+                "contributionCount": 1,
+                "date": "2027-01-01"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 1,
+                "date": "2027-01-01"
               }
             ]
           }
@@ -32502,6 +32495,6 @@
     ],
     "closedIssues": 41,
     "openIssues": 1,
-    "fetchedAt": 1798745381573
+    "fetchedAt": 1798831558066
   }
 }
